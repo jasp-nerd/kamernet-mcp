@@ -1,0 +1,37 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.jasp-nerd/kamernet-mcp",
+  "title": "Kamernet",
+  "description": "Search Kamernet.nl, the Dutch platform for rooms, studios and apartments: filters, full listing details, new-listing monitoring and a scoring rubric for AI agents.",
+  "repository": {
+    "url": "https://github.com/jasp-nerd/kamernet-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "registryBaseUrl": "https://pypi.org",
+      "identifier": "kamernet-mcp",
+      "version": "0.1.0",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "KAMERNET_EMAIL",
+          "description": "Optional: Kamernet account email — enables authenticated tools (account_status, reply_to_listing).",
+          "isRequired": false,
+          "isSecret": false
+        },
+        {
+          "name": "KAMERNET_PASSWORD",
+          "description": "Optional: Kamernet account password — enables authenticated tools.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

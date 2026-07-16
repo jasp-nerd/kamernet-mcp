@@ -1,0 +1,23 @@
+name: Publish to PyPI
+
+# Uses PyPI Trusted Publishing (OIDC) — no tokens.
+# One-time setup on pypi.org: add this repo + workflow as a trusted publisher
+# for the 'kamernet-mcp' project. See LAUNCH.md.
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment: release
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv build
+      - run: uv publish

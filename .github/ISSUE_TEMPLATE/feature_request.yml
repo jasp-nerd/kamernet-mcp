@@ -1,0 +1,20 @@
+name: Feature request
+description: An idea for a new tool, filter, or improvement
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: Describe the house-hunting task your agent can't do today.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+  - type: markdown
+    attributes:
+      value: |
+        Note: features that weaken the politeness policy (faster polling,
+        evading limits, bulk harvesting) will be declined — see CONTRIBUTING.md.
