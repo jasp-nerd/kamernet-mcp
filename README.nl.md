@@ -20,6 +20,12 @@
 
 Een kamer vinden in Nederland is bikkelhard: goede advertenties krijgen 60+ reacties binnen een uur. `kamernet-mcp` brengt Kamernet, het grootste Nederlandse platform voor kamers, studio's en appartementen, rechtstreeks in je AI-agent. Die zoekt met jouw criteria, leest volledige advertenties in het Nederlands en Engels, rangschikt ze op basis van je budget, en vertelt je wanneer er iets nieuws verschijnt.
 
+<div align="center">
+
+![kamernet-mcp doorzoekt Kamernet live](assets/demo.gif)
+
+</div>
+
 ```text
 Jij:    Zoek een gemeubileerde kamer in Utrecht onder €900, minimaal 15 m², en
         rangschik de top 3 op prijs-kwaliteit voor een werkende die inschrijving nodig heeft.

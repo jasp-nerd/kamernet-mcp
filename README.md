@@ -20,6 +20,12 @@
 
 Finding a room in the Netherlands is brutal: good listings get 60+ replies within the hour. `kamernet-mcp` puts Kamernet, the largest Dutch platform for rooms, studios and apartments, inside your AI agent. The agent searches with your criteria, reads full listings in English and Dutch, ranks them against your budget, and tells you when something new appears.
 
+<div align="center">
+
+![kamernet-mcp searching Kamernet live](assets/demo.gif)
+
+</div>
+
 ```text
 You:    Find me a furnished room in Utrecht under €900, at least 15 m², and rank
         the top 3 by value for a working professional who needs registration.
