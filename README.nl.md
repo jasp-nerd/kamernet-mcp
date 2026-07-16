@@ -222,7 +222,7 @@ Alles werkt zonder configuratie. Optionele omgevingsvariabelen:
 | `KAMERNET_EMAIL` | — | Activeert ingelogde tools. |
 | `KAMERNET_PASSWORD` | — | Activeert ingelogde tools. |
 | `KAMERNET_REQUEST_DELAY` | `1.0` | Minimaal aantal seconden tussen verzoeken aan kamernet.nl. Waarden onder 1.0 worden genegeerd. |
-| `KAMERNET_MAX_REPLIES_PER_SESSION` | `3` | Harde limiet op automatische reacties per serversessie. |
+| `KAMERNET_MAX_REPLIES_PER_SESSION` | `50` | Harde limiet op automatische reacties per serversessie. |
 | `KAMERNET_USER_AGENT` | transparante UA | Identificeert deze tool bij Kamernet, met een link naar deze repo. |
 
 ## Ingelogde tools (experimenteel)

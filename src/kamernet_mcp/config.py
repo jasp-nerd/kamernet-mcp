@@ -24,7 +24,7 @@ class Settings(BaseSettings):
     timeout: float = 30.0
     # Hard cap on reply_to_listing calls per server process, to prevent
     # an agent loop from spamming landlords.
-    max_replies_per_session: int = 3
+    max_replies_per_session: int = 50
 
     @property
     def auth_configured(self) -> bool:

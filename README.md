@@ -222,7 +222,7 @@ Everything works with zero config. Optional environment variables:
 | `KAMERNET_EMAIL` | — | Enables authenticated tools. |
 | `KAMERNET_PASSWORD` | — | Enables authenticated tools. |
 | `KAMERNET_REQUEST_DELAY` | `1.0` | Minimum seconds between requests to kamernet.nl. Values below 1.0 are ignored. |
-| `KAMERNET_MAX_REPLIES_PER_SESSION` | `3` | Hard cap on automated replies per server session. |
+| `KAMERNET_MAX_REPLIES_PER_SESSION` | `50` | Hard cap on automated replies per server session. |
 | `KAMERNET_USER_AGENT` | transparent UA | Identifies this tool to Kamernet, with a link to this repo. |
 
 ## Authenticated tools (experimental)

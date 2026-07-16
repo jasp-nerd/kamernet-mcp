@@ -2,7 +2,7 @@ name: Publish to PyPI
 
 # Uses PyPI Trusted Publishing (OIDC) — no tokens.
 # One-time setup on pypi.org: add this repo + workflow as a trusted publisher
-# for the 'kamernet-mcp' project. See LAUNCH.md.
+# for the 'kamernet-mcp' project (Settings -> Publishing, environment 'release').
 on:
   release:
     types: [published]
